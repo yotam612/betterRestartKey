@@ -1,0 +1,35 @@
+{
+  "geode": "4.10.0",
+  "gd": {
+    "win": "2.2074",
+    "android": "2.2074",
+    "mac": "2.2074",
+    "ios": "2.2074"
+  },
+  "id": "yotam612.better-restart-button",
+  "name": "Better Restart Button",
+  "version": "v1.0.0",
+  "developer": "yotam612",
+  "description": "",
+  "dependencies": {
+    "geode.node-ids": ">=v1.20.0",
+    "geode.custom-keybinds": ">=v1.11.0"
+  },
+  "settings": {
+    "restart-cooldown": {
+      "type": "float",
+      "name": "Restart cooldown",
+      "description": "Seconds after death before Jump restarts",
+      "default": 0.1,
+      "min": 0.0,
+      "max": 1.0,
+      "controls": {
+        "slider": true,
+        "slider-step": 0.01,
+        "input": true,
+        "arrows": true,
+        "arrow-step": 0.01
+      }
+    }
+  }
+}
